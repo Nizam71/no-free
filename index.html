@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student & Staff Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-right-buttons">
+            <button id="logout-top-btn" class="hidden">Logout</button>
+        </div>
+        <div id="portal-entry">
+            <h2>Welcome to the Portal</h2>
+            <div class="role-selection">
+                <button id="staff-btn">Staff</button>
+                <button id="student-btn">Student</button>
+            </div>
+            <form id="login-form" class="hidden">
+                <h3>Login</h3>
+                <label for="email">Email ID:</label>
+                <input type="email" id="email" required>
+                <label for="password">Password:</label>
+                <input type="password" id="password" required>
+                <button type="submit">Log In</button>
+                <p id="login-message" class="message"></p>
+            </form>
+            <form id="staff-registration-form" class="hidden">
+                <h3>Staff Registration</h3>
+                <label for="staff-name">Your Name:</label>
+                <input type="text" id="staff-name" required>
+                <label for="staff-subject">Subject Taught:</label>
+                <input type="text" id="staff-subject" required>
+                <label for="staff-email">Email ID:</label>
+                <input type="email" id="staff-email" required>
+                <label for="staff-password">Password:</label>
+                <input type="password" id="staff-password" required>
+                <button type="submit">Register</button>
+                <p id="registration-message" class="message"></p>
+            </form>
+        </div>
+        <div id="qa-platform" class="hidden">
+            <h2>Ask Your Question 🙋‍♂️ My Dear Be Cool</h2>
+            <textarea id="questionInput" placeholder="Type your question..."></textarea>
+            <button id="postQuestionBtn">Post Question</button>
+            <div id="questionsList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
